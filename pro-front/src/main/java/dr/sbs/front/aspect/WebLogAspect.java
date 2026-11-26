@@ -73,7 +73,7 @@ public class WebLogAspect {
     }
     long endTime = System.currentTimeMillis();
     webLog.setBasePath(RequestUtil.getBasePath(request));
-    webLog.setIp(request.getRemoteUser());
+    webLog.setIp(request.getRemoteAddr());
     webLog.setMethod(request.getMethod());
     webLog.setParameter(getParameter(method, joinPoint.getArgs()));
     webLog.setResult(result);
